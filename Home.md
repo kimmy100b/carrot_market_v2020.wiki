@@ -7,3 +7,6 @@
   - [Branch convention]()
   - [Coding convention]()
 
+- schedule
+  - "계획 : 9주차"
+  - [1주차]() 
