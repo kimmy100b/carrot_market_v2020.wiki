@@ -12,7 +12,7 @@
 - [] 마이페이지
   - [] 내가 쓴 글 보기
 
-# 1 Week Plan
+# 1 Week Plan 🌱
 - [] 개발환경 구축 (Jsp)
   - [] DB(MySql) 연결
   - [] Jsp 로 "Hello World!"띄우기
