@@ -10,4 +10,4 @@
 - schedule
 
   `계획 : 9주차`
-  - [1주차]() 
+  - [1주차](https://github.com/kimmy100b/shopping_mall_2020/wiki/1WeekPlan) 
