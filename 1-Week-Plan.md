@@ -19,3 +19,4 @@
   - [ ] Tomcat 서버 구축
   - [ ] JSP 알아보기 (개인 블로그에 업로드)
   - [ ] Project 구조 알아보기 (개인 블로그에 업로드)
+  - [ ] Maven Project? Dynamic Project? (개인 블로그에 업로드)
