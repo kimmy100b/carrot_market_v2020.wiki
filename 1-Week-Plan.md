@@ -17,6 +17,8 @@
   - [ ] DB(MySql) 연결
   - [ ] Jsp 로 "Hello World!"띄우기
   - [ ] Tomcat 서버 구축
-  - [ ] JSP 알아보기 (개인 블로그에 업로드)
+  - [ ] JSP 알아보기
+     - [kimmy blog]()
+     - [doozi blog](https://doozi316.github.io/web/2020/09/10/WEB24/)
   - [ ] Project 구조 알아보기 (개인 블로그에 업로드)
   - [ ] Maven Project? Dynamic Project? (개인 블로그에 업로드)
