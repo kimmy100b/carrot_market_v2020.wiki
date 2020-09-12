@@ -14,9 +14,9 @@
 
 # 1 Week Plan
 - [ ] 개발환경 구축 (Jsp)
-  - [ ] DB(MySql) 연결
-  - [ ] Jsp 로 "Hello World!"띄우기
-  - [ ] Tomcat 서버 구축
+  - [X] DB(MySql) 연결
+  - [X] Jsp 로 "Hello World!"띄우기
+  - [X] Tomcat 서버 구축
   - [ ] JSP 알아보기
      - [kimmy blog]()
      - [doozi blog](https://doozi316.github.io/web/2020/09/10/WEB24/)
