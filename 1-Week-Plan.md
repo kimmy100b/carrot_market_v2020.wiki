@@ -18,7 +18,7 @@
   - [X] Jsp 로 "Hello World!"띄우기
   - [X] Tomcat 서버 구축
   - [ ] JSP 알아보기
-     - [kimmy blog]()
+     - [kimmy blog](https://kimmy100b.github.io/jsp/2020/09/11/JSP/)
      - [doozi blog](https://doozi316.github.io/web/2020/09/10/WEB24/)
   - [ ] Project 구조 알아보기 (개인 블로그에 업로드)
   - [ ] Maven Project? Dynamic Project? (개인 블로그에 업로드)
