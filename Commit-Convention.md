@@ -1,4 +1,4 @@
-# Commit Convention
+
 커밋 메시지를 작성할 때는 원칙을 정하고 일관성 있게 작성해야한다. <br> 아래 내용은 Udacity Git Commit Message Style Guide에 따라 작성된 내용입니다.<br>
 
 ## git 커밋 메시지를 잘 쓰려고 노력해야 하는 이유
