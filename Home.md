@@ -2,6 +2,8 @@
 
 ## Index 📔 
 
+- Rule 📏 
+  - [개발 규칙](https://github.com/kimmy100b/shopping_mall_2020/wiki/Dev-Rule)
 - Style 💄 
   - [Commit convention](https://github.com/kimmy100b/shopping_mall_2020/wiki/Commit-Convention)
   - [Branch convention]()
