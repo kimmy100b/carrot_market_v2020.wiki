@@ -10,6 +10,8 @@
 8. 소스트리로 이동하면 pull과 push에 둘 다 떠있는 것을 확인할 수 있다. 확인 후 터미널 창 열기
 9. `git push --force-with-lease`를 입력
 
+<br/>
+
 # Rebase를 하다가 충돌이 난 경우
 
 1. 이클립스에서 CONFLICT(충돌)을 해결한다.
@@ -18,10 +20,14 @@
   - rebase가 끝나지 않은 상태에서 터미널을 닫으려고하면 경고창이 발생한다.
 3. 그 상태에서 `git rebase --continue` 를 입력하면 rebase가 다시 시작된다.
 
+<br/>
+
 # Rebase를 중도 포기하고 싶은 경우
 
 1. `git rebase --abort`를 입력한다.
   - rebase를 시도하기 전 상태로 돌아가게된다.
+
+<br/>
 
 # Rebase를 사용해야하는 이유
 
