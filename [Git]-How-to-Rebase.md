@@ -35,10 +35,16 @@
 - "합친다" 라는 개념이 Merge와 헷갈리게 느껴질 수도 있지만 다르다.
   - Merge
     - 두가지 브랜치를 합쳐 새로운 브랜치 상태를 만드는 것.
-    - 예를들면, `master` 브랜치에 `feat/login` 브랜치를 머지 시킨다고 하면, master와 feat/login 이 합쳐져서 이전의 `master`와는 다른 소스코드의 `master`가 된다. 
+    - 예를들면, `master` 브랜치에 `feat/login` 브랜치를 머지 시킨다고 하면, `master` 와 `feat/login` 이 합쳐져서 이전의 `master`와는 다른 소스코드의 `master`가 된다. 
   - rebase
     - 정렬의 개념
     - 예를 들면 `feat/login` 브랜치를 생성했던 `master` 시점과 현재 `master` 상태가 다를때(예. `master`에 다른 브랜치가 병합되어 `master` 소스코드가 변경되었을 때), 리베이스를 진행한다.
     - 브랜치의 커밋들을 합치면서 현 `master` 시점에 맞게 브랜치를 정렬시킨다.
-- 리베이스를 해야만 현 `master`의 상태에서 이어서 작업을 한것처럼 돼 충돌이 나지 않는다.
+- 리베이스를 해야 현 `master`의 상태에서 이어서 작업을 한것처럼 돼 충돌이 나지 않는다.
+- squash merge(merge와 rebase를 합한 개념)를 사용하면 rebase를 굳이 해줄 필요는 없지만, 우린 rebase를 사용해서 진행하도록한다.
 
+<br/>
+
+# 참고
+
+<https://im-developer.tistory.com/182>
