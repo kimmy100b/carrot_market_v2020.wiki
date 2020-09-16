@@ -7,7 +7,7 @@
 - Style 💄 
   - [Commit convention](https://github.com/kimmy100b/shopping_mall_2020/wiki/Commit-Convention)
   - [Branch convention](https://github.com/kimmy100b/carrot_market_v2020/wiki/Branch-convention)
-  - [Coding convention]()
+  - [Coding convention](https://github.com/kimmy100b/shopping_mall_2020/wiki/Coding-Convention)
 - Setting :runner: 
   - [How to run](https://github.com/kimmy100b/shopping_mall_2020/wiki/How-to-run)
 
