@@ -15,8 +15,7 @@
 # 2 Week Plan
 - [ ] header, footer, 로그인, 회원가입 UI 구현
   - kimmy
-    - [ ] header
+    - [x] viewFragment - header, navigation, footer
     - [ ] 로그인
   - doozi
-    - [ ] footer
     - [ ] 회원가입
