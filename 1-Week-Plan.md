@@ -19,16 +19,16 @@
   - [X] Tomcat 서버 구축
 - [X] JSP 알아보기
    - kimmy 🐯
-     - [kimmy blog](https://kimmy100b.github.io/jsp%20servlet/2020/09/11/JSP/#)
+     - [JSP에 대한 것](https://kimmy100b.github.io/jsp%20servlet/2020/09/11/JSP/#)
    - doozi 🐹
      - [JSP 는 frontend인가 backend인가?](https://doozi316.github.io/web/2020/09/10/WEB24/)
 - [X] Project 구조 알아보기 (개인 블로그에 업로드)
    - kimmy 🐯
-     - [자바웹어플리케이션의 폴더구조](https://kimmy100b.github.io/jsp%20servlet/2020/09/10/Servlet/)
-     - [pom.xml파일태그](https://kimmy100b.github.io/maven/2020/09/10/maven/)
+     - [Maven이란? 그리고 Dynamic Web Project?](https://kimmy100b.github.io/maven/2020/09/16/maven/#)
    - doozi 🐹
      - [Maven이란? 그리고 Dynamic Web Project?](https://doozi316.github.io/web/2020/09/14/WEB27)
-- [ ] Maven Project? Dynamic Project? (개인 블로그에 업로드)
+- [X] Maven Project? Dynamic Project? (개인 블로그에 업로드)
    - kimmy 🐯
+     - [Maven이란? 그리고 Dynamic Web Project?](https://kimmy100b.github.io/maven/2020/09/16/maven/#)
    - doozi 🐹
      - [Maven이란? 그리고 Dynamic Web Project?](https://doozi316.github.io/web/2020/09/14/WEB27)
