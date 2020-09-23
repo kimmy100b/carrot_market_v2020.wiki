@@ -13,9 +13,9 @@
   - [ ] 내가 쓴 글 보기
 
 # 2 Week Plan
-- [ ] header, footer, 로그인, 회원가입 UI 구현
+- [x] header, footer, 로그인, 회원가입 UI 구현
   - kimmy
     - [x] viewFragment - header, navigation, footer
-    - [ ] 로그인
+    - [x] 로그인
   - doozi
-    - [ ] 회원가입
+    - [x] 회원가입
